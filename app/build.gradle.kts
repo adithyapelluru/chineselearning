@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myapplication"
+    namespace = "com.example.chineselearning"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.habittracker" 
+        applicationId = "com.example.chineselearning" 
         minSdk = 24
         targetSdk = 34
         versionCode = 1
@@ -85,19 +85,13 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
     
-    // Room components
+    // Room components for storing vocabulary
     implementation("androidx.room:room-runtime:2.6.1")
     implementation("androidx.room:room-ktx:2.6.1")
     ksp("androidx.room:room-compiler:2.6.1")
     
     // ViewModel
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0")
-    
-    // WorkManager for reminders
-    implementation("androidx.work:work-runtime-ktx:2.9.0")
-    
-    // Charts
-    implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")
     
     // Navigation
     implementation("androidx.navigation:navigation-compose:2.7.6")

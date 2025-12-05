@@ -1,130 +1,77 @@
-# Habit Tracker Android App
+# Chinese Learning App
 
-A modern, feature-rich habit tracking application built with Kotlin and Jetpack Compose.
+A modern Android app for learning Chinese language with vocabulary, flashcards, and quizzes.
 
 ## Features
 
-### 📅 Multiple Views
-- **Daily View**: Track your habits for the current week with a rolling 7-day view
-- **Monthly View**: See your entire month at a glance with expandable habit calendars
-- **Streaks View**: Monitor your habit streaks and consistency over time
-
-### ✅ Smart Tracking
-- Mark habits as complete only for TODAY (prevents backdating/future-dating)
-- Once marked complete, habits cannot be unchecked (maintains data integrity)
-- Visual indicators: Blue (completed), Light Green (today), Gray (past/future)
-- Automatic streak calculation
-
-### 🔔 Interactive Notifications
-- Schedule daily reminders for each habit
-- Action buttons in notifications: "Yes ✓" or "No ✗"
-- Mark habits complete directly from notifications
-- Confirmation feedback when completed via notification
-
-### 🗑️ Habit Management
-- Long-press (2 seconds) on any habit to delete
-- Cascade delete removes all completion history
-- Clean, intuitive UI without clutter
-
-### 💾 Data Persistence
-- Room Database for reliable local storage
-- Foreign key relationships with cascade delete
-- Automatic data refresh across all views
+- **Vocabulary Lessons**: Browse and learn Chinese words with pinyin and English translations
+- **Flashcards**: Interactive flashcards to practice vocabulary
+- **Quizzes**: Test your knowledge with multiple-choice quizzes
+- **Progress Tracking**: Track your learning progress and statistics
+- **Categories**: Words organized by categories (Greetings, Pronouns, Food, etc.)
+- **Levels**: Progressive difficulty levels
 
 ## Tech Stack
 
-- **Language**: Kotlin
-- **UI Framework**: Jetpack Compose
-- **Architecture**: MVVM (Model-View-ViewModel)
-- **Database**: Room
-- **Notifications**: AlarmManager + NotificationCompat
-- **Async**: Kotlin Coroutines + Flow
+- **Kotlin** - Programming language
+- **Jetpack Compose** - Modern UI toolkit
+- **Room Database** - Local data persistence
+- **MVVM Architecture** - Clean architecture pattern
+- **Material 3** - Modern Material Design
 
-## Screenshots
+## Getting Started
 
-*(Add screenshots here)*
-
-## Installation
-
-1. Clone this repository
+1. Clone the repository
 2. Open in Android Studio
-3. Sync Gradle files
-4. Run on an Android device or emulator (API 26+)
+3. Build and run on an emulator or device (API 24+)
 
-## Permissions
+## App Structure
 
-- `POST_NOTIFICATIONS` - For daily habit reminders
-- `SCHEDULE_EXACT_ALARM` - For precise notification timing
-- `RECEIVE_BOOT_COMPLETED` - To reschedule notifications after device restart
+- `data/` - Database entities, DAOs, and database setup
+- `ui/screens/` - Compose UI screens (Home, Lesson, Quiz, Flashcards)
+- `ui/theme/` - App theming and colors
+- `viewmodel/` - ViewModels for managing UI state
 
-## Usage
+## HSK 1.0 (2024) Vocabulary
 
-### Adding a Habit
-1. Tap the "+" button in the bottom navigation
-2. Enter habit name
-3. Set notification time
-4. Save
+The app comes pre-loaded with **500 HSK 1.0 words** (new 2024 standard) organized into categories:
+- **Numbers** - 一, 二, 三... 十, 百, 千, 万
+- **Pronouns** - 我, 你, 他, 她, 它, 我们, 你们, 他们
+- **Questions** - 什么, 谁, 哪, 哪儿, 怎么, 为什么, 多少
+- **Verbs** - 是, 有, 在, 做, 去, 来, 看, 听, 说, 读, 写, 吃, 喝, 买, 卖, etc.
+- **People** - 人, 家, 爸爸, 妈妈, 儿子, 女儿, 老师, 学生, 朋友, 医生
+- **Time** - 时间, 年, 月, 日, 今天, 明天, 昨天, 上午, 中午, 下午, 晚上
+- **Places** - 地方, 学校, 教室, 医院, 商店, 饭馆, 公司, 银行, 中国, 北京
+- **Position** - 上, 下, 前, 后, 左, 右, 里, 外, 中间, 旁边
+- **Things** - 东西, 书, 笔, 纸, 桌子, 椅子, 电脑, 电视, 电话, 手机, 衣服
+- **Food** - 饭, 米饭, 面条, 菜, 肉, 鱼, 水果, 苹果, 水, 茶, 咖啡
+- **Transport** - 车, 汽车, 出租车, 公共汽车, 火车, 飞机, 船, 自行车
+- **Animals** - 猫, 狗, 鸟, 羊, 牛, 马
+- **Adjectives** - 大, 小, 多, 少, 长, 短, 高, 矮, 新, 旧, 好, 坏, 快, 慢, 冷, 热
+- **Body** - 身体, 头, 脸, 眼睛, 耳朵, 鼻子, 嘴, 手, 脚
+- **Weather** - 天气, 晴天, 阴天, 雨, 雪, 风, 太阳, 月亮, 星星
+- **Greetings** - 你好, 您好, 谢谢, 不客气, 对不起, 没关系, 再见, 请, 欢迎
+- **Particles** - 不, 没, 很, 太, 都, 也, 还, 的, 了, 着, 过, 吗, 呢, 吧
+- **Conjunctions** - 和, 跟, 或者, 但是, 可是, 因为, 所以, 如果
+- **Measure Words** - 个, 只, 条, 张, 件, 双, 杯, 瓶, 碗
+- **Language** - 汉语, 中文, 英语, 字, 词, 句子, 意思
+- **Activities** - 运动, 足球, 篮球, 乒乓球, 羽毛球, 比赛
+- **Work** - 事情, 问题, 办法, 开始, 结束, 完, 准备, 介绍
+- **Shopping** - 买东西, 卖东西, 价格, 元, 毛, 分
+- **Feelings** - 喜欢, 爱好, 兴趣, 生气, 担心, 害怕, 舒服, 疼, 饿, 渴
+- **Common** - 岁, 次, 遍, 样子, 颜色, 声音, 笑, 哭, 唱, 跳, 洗, 休息, 睡, 醒, 病, 药
 
-### Marking Complete
-- **From App**: Tap today's circle (light green) in Daily or Monthly view
-- **From Notification**: Tap "Yes ✓" button when notification appears
-
-### Viewing Streaks
-1. Navigate to Streaks view (star icon)
-2. Select month from dropdown
-3. Tap habit name to expand and see detailed calendar
-
-### Deleting a Habit
-1. Long-press (hold for 2 seconds) on any habit card
-2. Confirm deletion in dialog
-
-## Project Structure
-
-```
-app/src/main/java/com/example/myapplication/
-├── data/
-│   ├── Habit.kt                 # Habit entity
-│   ├── HabitCompletion.kt       # Completion entity with foreign key
-│   ├── HabitDao.kt              # Database access object
-│   └── HabitDatabase.kt         # Room database
-├── viewmodel/
-│   └── HabitViewModel.kt        # ViewModel for habit operations
-├── ui/theme/                    # Theme configuration
-├── MainActivity.kt              # Main UI with Compose
-├── NotificationScheduler.kt     # Notification handling
-└── BootReceiver.kt              # Boot completion receiver
-```
-
-## Key Features Implementation
-
-### Today-Only Marking
-- Prevents habit manipulation by locking past and future dates
-- Only current day is clickable and highlighted in light green
-- Encourages honest, real-time tracking
-
-### Permanent Completions
-- Once marked complete, habits cannot be unchecked
-- Maintains data integrity and honest tracking history
-- Visual feedback with checkmark on completed days
-
-### Cascade Delete
-- Foreign key relationship ensures all completions are deleted with habit
-- Database version 2 with proper schema migration
+Each word includes:
+- Chinese characters
+- Pinyin pronunciation
+- English translation
+- Checkbox to track learning progress
 
 ## Future Enhancements
 
-- [ ] Habit categories/tags
-- [ ] Custom habit colors
-- [ ] Statistics and insights
-- [ ] Export data to CSV
-- [ ] Dark mode
-- [ ] Widget support
-- [ ] Backup and restore
-
-## License
-
-MIT License - feel free to use this project for learning or personal use.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
+- Audio pronunciation
+- Writing practice
+- More vocabulary categories
+- Spaced repetition algorithm
+- User accounts and cloud sync
+- Character stroke order animations

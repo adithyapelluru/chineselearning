@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Habit Tracker"
+rootProject.name = "Chinese Learning"
 include(":app")
